@@ -7,6 +7,7 @@
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+  max-height: 80dvh;
 }
 
 .cart-header {
@@ -50,13 +51,13 @@
 
 .cart-details p {
   margin: 0;
-  color: var(--muted);
+  color: #94a3b8;
 }
 
 .cart-details button {
   width: fit-content;
-  background: var(--danger);
-  color: #fff;
+  background: rgb(251, 113, 133);
+  color: rgb(255, 255, 255);
 }
 
 .cart-summary {
@@ -77,13 +78,13 @@
 
 .cart-total {
   font-size: 1.25rem;
-  color: var(--brand-strong);
+  color:  rgb(56, 189, 248);
 }
 
 .cart-empty {
   padding: 1.5rem;
   border-radius: 20px;
   background: rgba(96, 165, 250, 0.08);
-  color: var(--text);
+  color:  rgb(226, 232, 240);
   text-align: center;
 }

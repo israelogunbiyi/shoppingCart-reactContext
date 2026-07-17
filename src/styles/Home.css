@@ -2,6 +2,7 @@
   display: grid;
   gap: 1.5rem;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+
 }
 
 .product-container {
@@ -45,5 +46,5 @@
   width: 100%;
   margin-top: 0.75rem;
   background: linear-gradient(135deg, #60a5fa, #38bdf8);
-  color: #0f172a;
+  color: rgb(15, 23, 42);
 }
