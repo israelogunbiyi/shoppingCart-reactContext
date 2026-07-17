@@ -1,7 +1,7 @@
 import ProductsProvider from "./components/ProductsContext.jsx";
-import Home from './components/Home'
+import Home from "./components/Home";
 import Cart from "./components/Cart";
-import './App.css'
+import "./App.css";
 
 function App() {
   return (
@@ -20,7 +20,7 @@ function App() {
         </main>
       </div>
     </ProductsProvider>
-  )
+  );
 }
 
-export default App
+export default App;

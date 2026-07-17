@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ProductsContext } from "../products/ProductsContext.js";
-import initialProducts from '../products/products.js'
+import initialProducts from "../products/products.js";
 
 function ProductsProvider({ children }) {
   const [products] = useState(initialProducts);
@@ -11,7 +11,7 @@ function ProductsProvider({ children }) {
       const existingItem = prev.find((item) => item.id === p.id);
       if (existingItem) {
         return prev.map((item) =>
-          item.id === p.id ? { ...item, quantity: item.quantity + 1 } : item
+          item.id === p.id ? { ...item, quantity: item.quantity + 1 } : item,
         );
       }
 
@@ -20,11 +20,13 @@ function ProductsProvider({ children }) {
   }
 
   const removeFromCart = (id) => {
-    setCartItem(prev => prev.filter(item => item.id !== id));
-  }
+    setCartItem((prev) => prev.filter((item) => item.id !== id));
+  };
 
   return (
-    <ProductsContext.Provider value={{ products, addToCart, cartItem, removeFromCart }}>
+    <ProductsContext.Provider
+      value={{ products, addToCart, cartItem, removeFromCart }}
+    >
       {children}
     </ProductsContext.Provider>
   );
