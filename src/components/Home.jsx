@@ -4,12 +4,13 @@ import "../styles/Home.css";
 
 function Home() {
   const { products, addToCart } = useContext(ProductsContext);
+  console.log(products)
   return (
     <div className="product-flex">
       {products.map((product) => (
         <div key={product.id} className="product-container">
           <img
-            src={product.image}
+            src={product.image} 
             alt={product.product_name}
             width={200}
             height={200}

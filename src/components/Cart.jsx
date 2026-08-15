@@ -4,11 +4,12 @@ import "../styles/Cart.css";
 
 function Cart() {
   const { cartItem, removeFromCart } = useContext(ProductsContext);
+  console.log(cartItem)
   const totalPrice = cartItem.reduce((total, item) => {
     const quantity = item.quantity || 1;
     return total + item.price * 0.01 * quantity;
   }, 0);
-
+ 
   return (
     <section className="cart-container">
       <div className="cart-header">

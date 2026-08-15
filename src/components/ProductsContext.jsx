@@ -3,7 +3,7 @@ import { ProductsContext } from "../products/ProductsContext.js";
 import initialProducts from "../products/products.js";
 
 function ProductsProvider({ children }) {
-  const [products] = useState(initialProducts);
+  const products = initialProducts;
   const [cartItem, setCartItem] = useState([]);
 
   function addToCart(p) {
